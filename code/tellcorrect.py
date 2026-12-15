@@ -82,7 +82,6 @@ def main():
     corrected_flux  = data_flux  / tell_obs
     corrected_error = error_flux / tell_obs
 
-    # ---------- 诊断图 ----------
     fig, axes = plt.subplots(2, 1, figsize=(12, 8), sharex=True,
                              gridspec_kw={'height_ratios': [2, 1]})
 
@@ -107,4 +106,12 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    wave_flux, corrected_flux, corrected_error = main()
+
+    def make_txt(wave, flux, error, output_path):
+        with open(output_path, 'w') as f:
+            f.write("# Wavelength (um)    Flux    Error\n")
+            for w, fl, err in zip(wave, flux, error):
+                f.write(f"{w}    {fl}    {err}\n")
+    
+    make_txt(wave_flux, corrected_flux, corrected_error, "code/coadded_spectrum_corrected_longsight.txt")

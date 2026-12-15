@@ -1,0 +1,5 @@
+    INFO | 2026-12-15 16:40:16 | inputfiles.py:from_file:136 | Loading the reduction file
+    INFO | 2026-12-15 16:40:16 | inputfiles.py:from_file:214 | Flux input file loaded successfully.
+ WARNING | 2026-12-15 16:40:16 | parset.py:to_config:662 | Selected configuration file already exists and will be overwritten!
+    INFO | 2026-12-15 16:40:17 | datamodel.py:from_file:1558 | Loading SensFunc from /mnt/disk1/myresource/fire/magellan_fire_long_A/74/false_sensfunc.fits
+   ERROR | 2026-12-15 16:40:17 | datamodel.py:_check_parsed:1157 | PypeItDataModelError: The HDU(s) cannot be parsed by a SensFunc object!

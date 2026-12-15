@@ -1,0 +1,14 @@
+# Auto-generated Flux input file using PypeIt version: 2.0.1
+# UTC 2026-11-16T00:38:40.708+00:00
+
+# User-defined execution parameters
+[fluxcalib]
+  extinct_correct = False  # Set to True if your SENSFUNC derived with the UVIS algorithm
+# Please add your SENSFUNC file name below before running pypeit_flux_calib
+
+# Data block 
+flux read
+ path .
+                                                  filename | sensfile
+fake_test_fluxing.fits| new_false_sensfunc.fits
+flux end

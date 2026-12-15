@@ -5,6 +5,11 @@ from fire import *
 hdul=fits.open(sensfunc_path)
 #print(hdul[1].data)
 
+# #假的测试代码
+# fake_path='magellan_fire_long_A/Science.standard/false_sensfunc.fits'
+# hdul=fits.open(fake_path)
+
+
 data=hdul[1].data
 print(data.dtype.names)
 
